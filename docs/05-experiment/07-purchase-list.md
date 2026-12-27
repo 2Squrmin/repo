@@ -6,12 +6,12 @@
 
 | 항목 | 금액 (원) |
 |---|---|
-| 물품 합계 | 420,655 |
+| 물품 합계 | 378,965 |
 | 셀의 관세와 수입 부가세 | 0 |
-| 국내 배송비, 추정 | 7,700 |
-| 합계, 해외 배송비 별도 | 428,355 |
+| 국내 배송비, 추정 | 3,850 |
+| 합계, 해외 배송비 별도 | 382,815 |
 
-셀 값 154달러가 미국발 면세 한도 200달러 아래이므로 관세와 부가세는 0원으로 본다. 해외 배송비는 견적을 받기 전이며, 71,645원까지는 50만 원 안에 들어온다. 셀은 배송과 통관 기간을 미리 알 수 없으므로 가장 먼저 주문한다.
+셀 값 154달러가 미국발 면세 한도 200달러 아래이므로 관세와 부가세는 0원으로 본다. 해외 배송비는 견적을 받기 전이며, 117,185원까지는 50만 원 안에 들어온다. 셀은 배송과 통관 기간을 미리 알 수 없으므로 가장 먼저 주문한다.
 
 ## 구매할 물품
 
@@ -32,14 +32,12 @@
 | 9 | 방수 온도센서, 급수와 물통용 | DS18B20, 셀에 들어가는 물과 수소를 모으는 물통의 수온, 같은 신호선에 이어 씀 | 2 개 | 1,430 | 2,860 | [디바이스마트 VLT-THS008](https://www.devicemart.co.kr/goods/search?search_text=VLT-THS008) |
 | 7 | 송풍 팬 | 5 V, 40 mm, 온도 조절 상자 안의 공기를 섞음 | 1 개 | 5,940 | 5,940 | [디바이스마트 CNT-OFM137](https://www.devicemart.co.kr/goods/search?search_text=CNT-OFM137) |
 | 10 | 기압계 | BMP280 모듈 | 1 개 | 2,860 | 2,860 | [디바이스마트 VLT-THM028](https://www.devicemart.co.kr/goods/search?search_text=VLT-THM028) |
-| 8 | 눈금 실린더 | 100 mL, 폴리프로필렌, 눈금 1 mL | 1 개 | 26,290 | 26,290 | [캐시바이 Nalgene 3662-0100PK](https://cacheby.com/@daeilscience/products/9ceacf84-b05f-11ea-b3de-0242ac130004) |
 | 20 | 수소관 | 우레탄 호스, 내경 4 mm, 외경 6 mm, 셀 수소 출구에서 눈금 실린더까지 | 3 m | 770 | 2,310 | [디바이스마트 JISAN 6x4 투명](https://www.devicemart.co.kr/goods/search?search_text=%EC%9A%B0%EB%A0%88%ED%83%84+%ED%98%B8%EC%8A%A4+6mm) |
 | 7 | 급수용 실리콘 튜브 | 내경 4 mm, 외경 6 mm, 물병에서 셀까지 | 2 m | 1,430 | 2,860 | [디바이스마트 SZH-GNP158](https://www.devicemart.co.kr/goods/view?no=1329772) |
 | 11 | 탈이온수 | 저항률 1 MΩ cm 이상 | 1 통, 20 L | 24,750 | 24,750 | [캐시바이 대정화금 Water CP 20L](https://cacheby.com/@cacheby/products/921155ec-e732-40cc-ae05-ee0068b70ce5) |
 | 18 | 소형 전도도 측정기 | Coms HD416, 펜형 TDS와 EC 측정, 세션 전 탈이온수 오염 점검용 | 1 개 | 14,080 | 14,080 | [디바이스마트 Coms HD416](https://www.devicemart.co.kr/goods/view?no=1385797) |
 | 19 | 4선식 배선 | 바나나 악어 케이블 4쌍 | 1 세트 | 7,040 | 7,040 | [디바이스마트 Voltly](https://www.devicemart.co.kr/goods/view?no=15960156) |
 | 19 | 2 mm 바나나 변환 어댑터 | 셀 단자용, 6 A, 빨강과 검정 하나씩, 셀 단자 크기를 판매처에 확인한 뒤 주문 | 1 세트 | 10,626 | 10,626 | [디바이스마트 해외 부품 973600101, 973600100](https://www.devicemart.co.kr/goods/search?search_text=973600101) |
-| 24 | 보호안경 |  | 4 개 | 3,850 | 15,400 | [캐시바이 3M Virtua](https://cacheby.com/@cacheby/products/26ffe662-5bd4-11eb-ae93-0242ac130002) |
 | 25 | 수소 누출 감지기 | MQ-8 센서 모듈 | 1 개 | 2,420 | 2,420 | [디바이스마트 Voltly VLT-GS007](https://www.devicemart.co.kr/goods/search?search_text=VLT-GS007) |
 
 ## 사지 않는 것
@@ -50,6 +48,7 @@
 | 14, 15 | 기준 전압원, 기준 저항과 전류계 | 팀 멀티미터로 전압 기록과 션트를 교정한다. |
 | 7 | 온도 조절 상자 | 스티로폼 상자와 2 L 물병 네 개를 쓴다. |
 | 8 | 물통, 급수용 병, 수소를 많이 모을 병 | 집에 있는 깊은 통과 깨끗한 병, 1 L 이상인 페트병을 쓴다. |
+| 8, 24 | 눈금 실린더와 보호안경 | 학교 실험실의 것을 쓴다. 100 mL 눈금 실린더와 인원수만큼의 보호안경이 있는지 먼저 확인한다. |
 | 8 | 스탠드와 클램프 | 학교 실험실의 것을 쓴다. 쓸 수 있는지 먼저 확인한다. |
 | 17 | 얼음물 | 냉동실 얼음으로 만든다. |
 | 21 | 방수 처리 재료 | 셀을 물에 담그지 않으므로 쓰지 않는다. |
@@ -61,9 +60,9 @@
 
 | 셀 | 구성 | 설명서의 온도 | 셀 값 (원) | 이 목록에 넣은 합계 (원) |
 |---|---|---|---|---|
-| [E103](https://www.fuelcellstore.com/fuel-cell-education-products/educational-single-cells/electrolysis-single-cell/electrolyzer-cell-5-e103) | 한 셀, 2.9 cm² | 실온 | 117,797 | 339,568 |
-| [E105](https://www.fuelcellstore.com/fuel-cell-education-products/educational-single-cells/electrolysis-single-cell/quattro-electrolyzer-htec-e105) | 네 셀 직렬, 셀마다 2.9 cm² | 45도 미만의 물 | 206,144 | 428,355 |
-| [E208](https://www.fuelcellstore.com/fuel-cell-education-products/educational-single-cells/electrolysis-single-cell/1-cell-rebuildable-pem-electrolyzer-kit-htec-e208) | 한 셀, 16 cm² | 60도 이하의 물 | 관세 포함 349,856 | 571,627 |
+| [E103](https://www.fuelcellstore.com/fuel-cell-education-products/educational-single-cells/electrolysis-single-cell/electrolyzer-cell-5-e103) | 한 셀, 2.9 cm² | 실온 | 117,797 | 294,028 |
+| [E105](https://www.fuelcellstore.com/fuel-cell-education-products/educational-single-cells/electrolysis-single-cell/quattro-electrolyzer-htec-e105) | 네 셀 직렬, 셀마다 2.9 cm² | 45도 미만의 물 | 206,144 | 382,815 |
+| [E208](https://www.fuelcellstore.com/fuel-cell-education-products/educational-single-cells/electrolysis-single-cell/1-cell-rebuildable-pem-electrolyzer-kit-htec-e208) | 한 셀, 16 cm² | 60도 이하의 물 | 관세 포함 349,856 | 526,087 |
 
 합계는 모두 해외 배송비를 뺀 값이다. E103은 실온에서만 쓰도록 정해져 있어 온도에 따른 전압을 넓게 볼 수 없고, E208은 50만 원을 넘는다. E105는 45도 미만의 물을 쓸 수 있어 15, 25, 35, 42도에서 잴 수 있으며, 35도 자료로 모델을 평가하는 팀의 판정 기준도 그대로 쓸 수 있다.
 
@@ -73,7 +72,7 @@
 - 팀 목록의 셀은 단일 셀이다. E105는 네 셀을 직렬로 묶은 제품이므로 전압은 네 셀의 평균으로 구한다.
 - K형 열전대 대신 방수 온도센서를 쓴다.
 
-예산을 60만 원대로 늘릴 수 있으면 단일 셀이고 60도까지 쓸 수 있는 E208이 팀 문서에 더 가깝다.
+예산을 60만 원 안팎으로 늘릴 수 있으면 단일 셀이고 60도까지 쓸 수 있는 E208이 팀 문서에 더 가깝다.
 
 ## 주문 전에 확인할 것
 
